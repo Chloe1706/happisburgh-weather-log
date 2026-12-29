@@ -451,3 +451,4 @@ timestamp_utc,timestamp_local,location,windspeed_mph,windgust_mph,winddir_deg,pr
 2026-12-28T21:06:00Z,2026-12-28 21:06:00,"Happisburgh,Norfolk,UK",9.5,10.8,240.0,1020.0,6.9,79.3,0.0,88.0,6.2,Partially cloudy,visualcrossing/currentConditions
 2026-12-29T03:39:00Z,2026-12-29 03:39:00,"Happisburgh,Norfolk,UK",3.7,4.2,323.0,1018.0,7.6,76.1,0.0,100.0,6.2,Overcast,visualcrossing/currentConditions
 2026-12-29T12:00:00Z,2026-12-29 12:00:00,"Happisburgh,Norfolk,UK",14.0,13.9,238.0,1015.0,10.0,70.2,0.0,50.0,6.2,Partially cloudy,visualcrossing/currentConditions
+2026-12-29T19:47:00Z,2026-12-29 19:47:00,"Happisburgh,Norfolk,UK",17.8,20.3,209.0,1009.0,10.1,83.3,0.0,88.0,6.2,Partially cloudy,visualcrossing/currentConditions
